@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the Soccer World team to suggest a team, report a score update, or ask a question.">
+  <title>Soccer World | Contact Us</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="top-header">
+    <a href="index.html" class="logo">Soccer <span>World</span></a>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="teams.html">Teams</a></li>
+        <li><a href="players.html">Players</a></li>
+        <li><a href="matches.html">Matches</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="contact-hero">
+    <h1>Contact Us</h1>
+    <p>Have a question, score tip, or favorite team you want us to feature? Send us a message!</p>
+  </section>
+
+  <main id="main-content">
+    <h2>Send a Message to Soccer World</h2>
+    <form id="contact-form" action="#" method="post">
+      <label for="fan-name">Your Name:</label>
+      <input type="text" id="fan-name" name="fan-name" placeholder="Enter your full name" required>
+
+      <label for="fan-email">Your Email Address:</label>
+      <input type="email" id="fan-email" name="fan-email" placeholder="you@example.com" required>
+
+      <label for="favorite-team">Favorite Soccer Team:</label>
+      <input type="text" id="favorite-team" name="favorite-team" placeholder="e.g., Real Madrid, Arsenal, Argentina">
+
+      <label for="topic">Reason for Contacting:</label>
+      <select id="topic" name="topic">
+        <option value="general">General Question</option>
+        <option value="score-update">Match Score / Schedule Tip</option>
+        <option value="player-request">Request a Player or Team Profile</option>
+        <option value="feedback">Website Feedback</option>
+      </select>
+
+      <label for="message">Your Message:</label>
+      <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </main>
+
+  <footer id="site-footer">
+    <p>If you have any questions or comments please contact the <a href="mailto:webmaster@soccerworld.com">webmaster</a>.</p>
+    <p><a href="project.html">Project Proposal, Site Map &amp; Presentation</a></p>
+    <small>Notice: This is not a real company, this web site was developed for a class project.</small>
+  </footer>
+</body>
+</html>
